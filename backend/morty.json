@@ -1,0 +1,57 @@
+{
+  "shop_name": "Morty Store",
+  "description": "Morty Store is a cozy neighborhood shop offering freshly baked cakes, handmade sandwiches, and catering essentials like paper plates, candles, and plastic knives.",
+  "items": [
+    {
+      "category": "Cakes",
+      "products": [
+        {"name": "Chocolate Truffle Cake", "description": "Rich chocolate sponge layered with creamy chocolate ganache.", "price": 450},
+        {"name": "Dark Chocolate Cake", "description": "Decadent dark chocolate cake with smooth cocoa frosting.", "price": 480},
+        {"name": "Milk Chocolate Cake", "description": "Classic milk chocolate cake with light cream filling.", "price": 440},
+        {"name": "Choco Chip Cake", "description": "Soft chocolate sponge with chocolate chips and fudge topping.", "price": 460},
+        {"name": "Mocha Chocolate Cake", "description": "Chocolate and coffee blend cake topped with mocha cream.", "price": 470},
+        {"name": "Hazelnut Chocolate Cake", "description": "Layered chocolate cake filled with hazelnut praline cream.", "price": 490},
+        {"name": "Vanilla Bean Cake", "description": "Soft vanilla sponge made with real vanilla beans.", "price": 400},
+        {"name": "Red Velvet Cake", "description": "Classic red velvet with cream cheese frosting.", "price": 480},
+        {"name": "Blueberry Cheesecake", "description": "Creamy cheesecake with blueberry topping.", "price": 520},
+        {"name": "Black Forest Cake", "description": "German-style chocolate cake with cherries and whipped cream.", "price": 470},
+        {"name": "Pineapple Cake", "description": "Fresh pineapple-filled sponge cake topped with cream and slices.", "price": 420},
+        {"name": "Strawberry Cake", "description": "Soft pink sponge layered with strawberry compote and frosting.", "price": 430},
+        {"name": "Mango Cake", "description": "Seasonal mango cream cake made with fresh mango pulp.", "price": 440},
+        {"name": "Kiwi Fruit Cake", "description": "Light vanilla sponge topped with kiwi slices and glaze.", "price": 450},
+        {"name": "Mixed Fruit Cake", "description": "Colorful fruit-topped sponge cake with cream frosting.", "price": 460}
+      ]
+    },
+    {
+      "category": "Vegetarian Sandwiches",
+      "products": [
+        {"name": "Grilled Veggie Sandwich", "description": "Zucchini, bell peppers, and mushrooms with melted cheese.", "price": 120},
+        {"name": "Paneer Tikka Sandwich", "description": "Cottage cheese cubes marinated in tikka spices and grilled.", "price": 130},
+        {"name": "Cheese & Tomato Sandwich", "description": "Classic combination of fresh tomato slices and cheese.", "price": 100},
+        {"name": "Avocado Spinach Sandwich", "description": "Creamy avocado spread with baby spinach leaves.", "price": 140},
+        {"name": "Corn & Mayo Sandwich", "description": "Sweet corn kernels mixed with creamy mayonnaise.", "price": 110}
+      ]
+    },
+    {
+      "category": "Non-Vegetarian Sandwiches",
+      "products": [
+        {"name": "Chicken Club Sandwich", "description": "Triple layer sandwich with grilled chicken, lettuce, and mayo.", "price": 160},
+        {"name": "Tuna Melt Sandwich", "description": "Toasted sandwich with tuna filling and melted cheese.", "price": 170},
+        {"name": "Smoked Chicken Sandwich", "description": "Smoked chicken breast slices with lettuce and sauce.", "price": 180},
+        {"name": "Egg & Cheese Sandwich", "description": "Boiled eggs with cheese and herbs.", "price": 120},
+        {"name": "BBQ Chicken Sandwich", "description": "Grilled chicken in smoky BBQ sauce.", "price": 190}
+      ]
+    },
+    {
+      "category": "Essentials",
+      "products": [
+        {"name": "Small Paper Plates (10 pcs)", "description": "Disposable paper plates for parties and takeaways.", "price": 30},
+        {"name": "Birthday Candles (Pack of 10)", "description": "Colorful small candles for birthday cakes.", "price": 25},
+        {"name": "Number Candles", "description": "Numeric candles from 0–9 for birthdays and anniversaries.", "price": 20},
+        {"name": "Sparkling Candles (Pack of 5)", "description": "Sparkler-style candles for special celebrations.", "price": 60},
+        {"name": "Plastic Cake Knife", "description": "Durable plastic knife for cutting cakes safely.", "price": 15},
+        {"name": "Plastic Knife Set (5 pcs)", "description": "Pack of 5 disposable plastic knives.", "price": 40}
+      ]
+    }
+  ]
+}
